@@ -1,0 +1,84 @@
+{
+  "bio": {
+    "name": "Ganesh Pilli",
+    "title": "Full Stack Developer & Software Engineer",
+    "summary": "I'm a passionate full-stack developer with expertise in modern web technologies. I love building scalable applications using React, Next.js, Node.js, and cloud platforms. With a strong foundation in both frontend and backend development, I enjoy creating seamless user experiences and robust server-side solutions. I'm always eager to learn new technologies and contribute to meaningful projects that make a difference.",
+    "location": "Based in India",
+    "experience": "5+ years of experience in software development"
+  },
+  "skills": {
+    "frontend": [
+      "React",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS3",
+      "TailwindCSS",
+      "Vue.js",
+      "Responsive Design"
+    ],
+    "backend": [
+      "Node.js",
+      "Express.js",
+      "Python",
+      "PostgreSQL",
+      "MongoDB",
+      "Firebase",
+      "REST APIs",
+      "GraphQL",
+      "Microservices"
+    ],
+    "tools": [
+      "Git",
+      "Docker",
+      "AWS",
+      "Vercel",
+      "Figma",
+      "VS Code",
+      "Linux",
+      "Agile/Scrum"
+    ]
+  },
+  "projects": [
+    {
+      "name": "E-Commerce Platform",
+      "description": "A full-stack e-commerce solution built with Next.js, Node.js, and PostgreSQL. Features include user authentication, payment processing, and admin dashboard.",
+      "technologies": ["Next.js", "Node.js", "PostgreSQL", "Stripe", "TailwindCSS"],
+      "status": "Completed"
+    },
+    {
+      "name": "Task Management App",
+      "description": "A collaborative task management application with real-time updates, drag-and-drop functionality, and team collaboration features.",
+      "technologies": ["React", "TypeScript", "Firebase", "Material-UI"],
+      "status": "Completed"
+    },
+    {
+      "name": "Weather Dashboard",
+      "description": "A responsive weather dashboard that displays current weather conditions, forecasts, and interactive maps with location-based data.",
+      "technologies": ["Vue.js", "TailwindCSS", "Weather API", "Chart.js"],
+      "status": "Completed"
+    },
+    {
+      "name": "Portfolio Website",
+      "description": "This current portfolio website built with Next.js 14, TypeScript, TailwindCSS, and shadcn/ui components.",
+      "technologies": ["Next.js 14", "TypeScript", "TailwindCSS", "shadcn/ui"],
+      "status": "In Progress"
+    }
+  ],
+  "contact": {
+    "email": "ganesh@example.com",
+    "github": "https://github.com/ganeshpilli",
+    "linkedin": "https://linkedin.com/in/ganeshpilli",
+    "website": "https://ganeshpilli.dev"
+  },
+  "interests": [
+    "Web Development",
+    "Mobile App Development",
+    "Cloud Computing",
+    "Open Source",
+    "Machine Learning",
+    "DevOps",
+    "UI/UX Design"
+  ]
+}
